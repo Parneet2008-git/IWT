@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Styling Demonstration</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 20px;
+            font-size: 16px;
+        }
+
+        header, footer {
+            background-color: #234a70;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            color: darkblue;
+            text-align: center;
+            font-size: 28px;
+        }
+
+        .description {
+            color: #555555;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        #special {
+            background-color: lightyellow;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin-top: 20px;
+            border: 2px solid #cccccc;
+            border-radius: 8px;
+        }
+
+        .card li {
+            margin: 10px;
+            font-size: 17px;
+        }
+
+        a {
+            color: darkgreen;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Webpage</h1>
+        <p>Learning HTML and CSS</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>About CSS</h2>
+
+            <p class="description">
+                CSS makes webpages attractive by adding colors,
+                fonts, spacing, and different text styles.
+            </p>
+
+            <!-- Inline CSS -->
+            <p style="color: crimson; font-size: 20px;">
+                This paragraph demonstrates Inline CSS.
+            </p>
+
+            <p id="special">
+                This paragraph demonstrates an ID selector
+                and Internal CSS.
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Types of CSS</h2>
+
+            <ul>
+                <li>Inline CSS</li>
+                <li>Internal CSS</li>
+                <li>External CSS</li>
+            </ul>
+
+            <p>
+                Visit
+                <a href="https://www.w3.org/Style/CSS/">
+                    the CSS learning resource
+                </a>
+                to learn more.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Created by a Computer Science Student</p>
+    </footer>
+
+</body>
+</html>

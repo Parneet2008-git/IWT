@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accessible Student Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            line-height: 1.6;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+
+        header, nav, main, section, footer {
+            padding: 12px;
+            margin-bottom: 12px;
+        }
+
+        header {
+            background-color: #17365d;
+            color: white;
+        }
+
+        nav {
+            background-color: #dce6f1;
+        }
+
+        nav a {
+            margin-right: 15px;
+            color: #17365d;
+        }
+
+        a:focus, button:focus, input:focus,
+        select:focus, textarea:focus {
+            outline: 3px solid #e07b00;
+            outline-offset: 3px;
+        }
+
+        section {
+            background-color: white;
+            border: 1px solid #cccccc;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            max-width: 100%;
+        }
+
+        button {
+            padding: 10px;
+            margin-top: 12px;
+        }
+
+        .skip-link {
+            position: absolute;
+            left: -10000px;
+        }
+
+        .skip-link:focus {
+            position: static;
+        }
+
+        footer {
+            background-color: #17365d;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">
+        Skip to main content
+    </a>
+
+    <header>
+        <h1>College Student Portal</h1>
+        <p>Welcome to the student information portal.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#registration">Registration</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main-content">
+
+        <section id="home">
+            <h2>Home</h2>
+
+            <img
+                src="college.jpg"
+                alt="College campus building"
+                width="250"
+            >
+
+            <p>
+                This portal provides students with information
+                about courses, registration and college activities.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Available Courses</h2>
+
+            <ul>
+                <li>Computer Science Engineering</li>
+                <li>Mechanical Engineering</li>
+                <li>Electronics Engineering</li>
+                <li>Civil Engineering</li>
+            </ul>
+        </section>
+
+        <section id="registration">
+            <h2>Student Registration Form</h2>
+
+            <form action="#" method="post">
+
+                <label for="student-name">
+                    Full Name:
+                </label>
+                <input
+                    type="text"
+                    id="student-name"
+                    name="student-name"
+                    autocomplete="name"
+                    required
+                >
+
+                <label for="student-email">
+                    Email Address:
+                </label>
+                <input
+                    type="email"
+                    id="student-email"
+                    name="student-email"
+                    autocomplete="email"
+                    required
+                >
+
+                <label for="student-course">
+                    Select Course:
+                </label>
+                <select
+                    id="student-course"
+                    name="student-course"
+                    required
+                >
+                    <option value="">Choose a course</option>
+                    <option value="cse">
+                        Computer Science Engineering
+                    </option>
+                    <option value="me">
+                        Mechanical Engineering
+                    </option>
+                    <option value="ece">
+                        Electronics Engineering
+                    </option>
+                </select>
+
+                <label for="student-message">
+                    Additional Information:
+                </label>
+                <textarea
+                    id="student-message"
+                    name="student-message"
+                    rows="4"
+                    cols="30"
+                ></textarea>
+
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <p>Email: student@example.com</p>
+            <p>Office: Student Support Department</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>College Student Portal</p>
+        <p>All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

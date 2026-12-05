@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Student Portal</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Student Portal</h1>
+        <p>Welcome to your college dashboard</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#profile">Student Profile</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#notices">Notices</a> |
+        <a href="#feedback">Feedback</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section id="home">
+            <h2>Dashboard</h2>
+            <p>Welcome, Student! Access your academic information here.</p>
+
+            <h3>Quick Actions</h3>
+            <button type="button"
+                onclick="document.getElementById('courses').scrollIntoView()">
+                View Courses
+            </button>
+
+            <button type="button"
+                onclick="document.getElementById('feedback').scrollIntoView()">
+                Give Feedback
+            </button>
+        </section>
+
+        <hr>
+
+        <section id="profile">
+            <h2>Student Profile</h2>
+            <p><strong>Name:</strong> Rahul Sharma</p>
+            <p><strong>Student ID:</strong> STU1025</p>
+            <p><strong>Department:</strong> Computer Science Engineering</p>
+            <p><strong>Year:</strong> First Year</p>
+        </section>
+
+        <hr>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+
+            <ul>
+                <li>Introduction to Web Technology</li>
+                <li>Structured Programming Concepts</li>
+                <li>Fundamentals of Computer Science</li>
+                <li>Linear Algebra and Calculus</li>
+            </ul>
+
+            <button type="button"
+                onclick="alert('Course information opened!')">
+                View Course Details
+            </button>
+        </section>
+
+        <hr>
+
+        <section id="notices">
+            <h2>College Notices</h2>
+
+            <article>
+                <h3>Examination Update</h3>
+                <p>Students should check the examination timetable
+                before the examination dates.</p>
+            </article>
+
+            <article>
+                <h3>Assignment Submission</h3>
+                <p>Submit your pending assignments before the
+                deadline announced by your faculty.</p>
+            </article>
+
+            <article>
+                <h3>College Event</h3>
+                <p>Students are encouraged to participate in
+                upcoming college activities.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+            <p>Please share your suggestions with us.</p>
+
+            <form onsubmit="alert('Thank you! Your feedback has been submitted.'); return false;">
+
+                <label for="name">Student Name:</label><br>
+                <input type="text" id="name" name="name"
+                    placeholder="Enter your name" required>
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="rating">Rate the Student Portal:</label><br>
+                <select id="rating" name="rating" required>
+                    <option value="">Select a rating</option>
+                    <option value="excellent">Excellent</option>
+                    <option value="good">Good</option>
+                    <option value="average">Average</option>
+                    <option value="poor">Needs Improvement</option>
+                </select>
+                <br><br>
+
+                <label for="message">Your Feedback:</label><br>
+                <textarea id="message" name="message"
+                    rows="5" cols="35"
+                    placeholder="Write your suggestions here"
+                    required></textarea>
+                <br><br>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>ABC College Student Portal</p>
+        <p>For assistance, contact the college administration.</p>
+        <p>&copy; 2026 ABC College. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
+

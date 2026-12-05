@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+
+        /* Universal Selector */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Element Selector */
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            color: darkblue;
+            margin: 20px;
+        }
+
+        /* ID Selector */
+        #profile {
+            background-color: white;
+            padding: 25px;
+            margin: 20px auto;
+            width: 85%;
+            border: 2px solid navy;
+            border-radius: 10px;
+        }
+
+        /* Class Selector */
+        .name {
+            color: green;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Element Selector */
+        h2 {
+            color: darkblue;
+            border-bottom: 2px solid lightblue;
+            padding-bottom: 5px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            background-color: lightyellow;
+            padding: 10px;
+        }
+
+        input[type="email"] {
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+        /* Combined Selector */
+        #profile h2 {
+            text-transform: uppercase;
+        }
+
+        /* Specificity */
+        p {
+            color: blue;
+        }
+
+        .highlight {
+            color: red;
+        }
+
+        /* Button Styling */
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div id="profile">
+
+    <!-- Inline CSS -->
+    <h1 style="color:red; text-align:center;">
+        STUDENT PROFILE
+    </h1>
+
+    <h2 class="name">PARNEET KAUR</h2>
+
+    <p style="text-align:center;">
+        B.Tech Computer Science Engineering
+    </p>
+
+    <hr>
+
+    <h2>Personal Information</h2>
+
+    <p><b>Full Name:</b>Parneet kaur</p>
+    <p><b>Age:</b> 18 Years</p>
+    
+    <h2>Academic Information</h2>
+
+    <p><b>University:</b>Chitkara University</p>
+    <p><b>Course:</b> B.Tech Computer Science</p>
+    <p><b>Year:</b> First Year</p>
+    <p><b>Semester:</b> First Semester</p>
+    <p><b>Student ID:</b> 2610990213</p>
+    <p><b>Academic Interest:</b> Programming and Web Development</p>
+
+    <h2>Technical Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>C Programming</li>
+        <li>Basic Computer Knowledge</li>
+        <li>Problem Solving</li>
+    </ul>
+
+    <h2>Career Objective</h2>
+
+    <p>
+        My goal is to become a skilled software engineer.
+        I want to improve my programming knowledge,
+        develop creative projects and gain practical
+        experience in the field of technology.
+    </p>
+
+    <h2>Contact Information</h2>
+
+    <p><b>Email:</b> sanghera2june@gmail.com</p>
+    <p><b>Phone:</b> 6283684740</p>
+    <p><b>Address:</b>Ajit Nagar Jagraon Distt Ludhiana</p>
+
+    <h2>Contact Form</h2>
+
+    <form>
+        <p>Enter Your Name:</p>
+        <input type="text" placeholder="Your Name">
+
+        <p>Enter Your Email:</p>
+        <input type="email" placeholder="Your Email">
+
+        <p>Write Your Message:</p>
+        <input type="text" placeholder="Your Message">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <hr>
+
+    <p style="text-align:center;">
+        Thank You for Visiting My Profile!
+    </p>
+
+</div>
+
+</body>
+</html>
+
+Output Screenshot
